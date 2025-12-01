@@ -1,0 +1,2 @@
+def salom():
+    print("salom")
